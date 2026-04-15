@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPL Auction Pro</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="top">🏏 IPL AUCTION LIVE</div>
+
+<div class="scoreboard">
+<div id="MI">MI ₹120</div>
+<div id="CSK">CSK ₹120</div>
+<div id="RCB">RCB ₹120</div>
+<div id="GT">GT ₹120</div>
+<div id="RR">RR ₹120</div>
+<div id="DC">DC ₹120</div>
+</div>
+
+<h2 id="teamName">MI</h2>
+<h3 id="budget">₹120 Cr</h3>
+
+<div id="playerCard">Press NEXT PLAYER</div>
+
+<input id="bidInput" placeholder="Enter bid">
+
+<br><br>
+
+<button onclick="nextPlayer()">NEXT PLAYER</button>
+<button onclick="placeBid()">BID</button>
+<button onclick="buyPlayer()">BUY</button>
+
+<br><br>
+
+<button onclick="saveGame()">SAVE</button>
+<button onclick="loadGame()">LOAD</button>
+
+<script src="script.js"></script>
+</body>
+</html>
